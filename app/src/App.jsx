@@ -2,7 +2,8 @@ import styled from "styled-components";
 import { useState, useEffect } from "react";
 import SearchResults from "./components/searchResults/searchResults";
 
-export const BASE_URL = "http://localhost:9000";
+export const BASE_URL = 
+import.meta.env.VITE_BACKEND_URL || "https://practice-project4.onrender.com";
 
 const App = () => {
   const [cart, setCart] = useState([]);

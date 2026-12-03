@@ -1,7 +1,7 @@
 import styled from "styled-components";
 import { Button, Container } from "../../App.jsx";
 
-const BASE_URL = "http://localhost:9000";
+const BASE_URL = "https://practice-project4.onrender.com";
 const SearchResults = ({data, addToCart}) => {
   return (
      <FoodCardsContainer>
